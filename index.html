@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tea House</title>
+    <!--Favicon-->
+    <link rel="shortcut icon" href="./images/fresh-1.png" type="image/x-icon">
+    <!--Tailwind CSS-->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!--Google font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <!--Font Awesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        *{
+            font-family: "Manrope", sans-serif;
+            font-optical-sizing: auto; 
+        }
+    </style>
+</head>
+<body>
+    <!--Banner Section-->
+    <section class="grid grid-cols-1 md:grid-cols-2 container mx-auto">
+        <div class="banner-left space-y-[30px]">
+            <h2 class="text-[80px] font-bold">It's good <br>tea time at The<br> Tea House</h2>
+            <p class="text-[#777777]">Tea and Botanical Solutions Supplier Give Optimum<br> Satisfaction To Your Taste Buds.</p>
+            <button class="py-3 px-5 rounded-md text-white font-semibold bg-linear-to-r from-[#ff8938] to-[#ff0000]">Explore More <span class="-rotate-45 inline-block"><i class="fa-solid fa-right-long"></i></span></button>
+        </div>
+        <div class="banner-right flex justify-end items-end relative">
+            <img src="./images/banner.png" alt="">
+            <div class="bg-white rounded-xl shadow-2xl flex justify-center gap-2 items-center w-[250px] absolute bottom-[15px] left-[220px] py-[25px] px-[15px]">
+                <img src="./images/rating.png" alt="">
+                <div>
+                <h2 class="font-bold text-2xl">5.00</h2>
+                <p>Trust Rating</p>
+                </div>                
+            </div>
+        </div>
+    </section>
+
+    <!--Hero Section-->
+    <section class="container mx-auto my-[90px]">
+        <div class="text-center max-w-[65%] mx-auto mb-[50px]">
+            <h2 class="font-bold text-[45px]">Our Featured Products</h2>
+            <p class="text-[#777777]">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="bg-linear-to-b from-[#f4f4f4] to-[#f4f4f400] p-7 text-center rounded-md">
+                <img src="./images/tea-1.png" alt="" class="mx-auto mb-4">
+                <div>
+                    <h2 class="font-semibold text-xl">Milk Tea</h2>
+                    <p class="text-[#777777]">Creamer could be replaced by fresh milk</p>
+                </div>                
+            </div>
+            <div class="bg-linear-to-b from-[#f4f4f4] to-[#f4f4f400] p-7 text-center rounded-md">
+                <img src="./images/tea-2.png" alt="" class="mx-auto mb-4">
+                <div>
+                    <h2 class="font-semibold text-xl">Black Tea</h2>
+                    <p class="text-[#777777]">Creamer could be replaced by fresh milk</p>
+                </div>                
+            </div>
+            <div class="bg-linear-to-b from-[#f4f4f4] to-[#f4f4f400] p-7 text-center rounded-md">
+                <img src="./images/tea-3.png" alt="" class="mx-auto mb-4">
+                <div>
+                    <h2 class="font-semibold text-xl">Lemon Tea</h2>
+                    <p class="text-[#777777]">Creamer could be replaced by fresh milk</p>
+                </div>                
+            </div>
+            <div class="bg-linear-to-b from-[#f4f4f4] to-[#f4f4f400] p-7 text-center rounded-md">
+                <img src="./images/tea-4.png" alt="" class="mx-auto mb-4">
+                <div>
+                    <h2 class="font-semibold text-xl">Green Tea</h2>
+                    <p class="text-[#777777]">Creamer could be replaced by fresh milk</p>
+                </div>                
+            </div>
+        </div>
+    </section>      
+
+    <!--Hero 2 Section-->
+    <section class="container mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 mb-[90px]">
+        <div class="gap-[30px] grid grid-cols-2 grid-rows-3">
+            <div class="row-span-1 bg-linear-to-r from-[#ff0000] to-[#ff8938] opacity-10 rounded-md"></div>
+            <div class="row-span-2 flex justify-center items-center bg-[#e6a6231a] rounded-md">
+                <img src="./images/fresh-1.png" alt="">
+            </div>
+            <div class="row-span-2 flex justify-center items-center bg-[#5776391a] rounded-md">
+                <img src="./images/fresh-2.png" alt="">
+            </div>
+            <div class="row-span-1 bg-linear-to-r from-[#d9d9d9] to-[#ffffff00] rounded-md"></div>          
+        </div>
+        <div class="space-y-4">
+            <h2 class="text-[45px] font-bold">Great Tea, Freshly <br> Presented</h2>
+            <p class="text-[#777777]">The meaning of gong cha is chanese is to provide the best tea to emperor<br> from all possessions . It represents the highest quality and self expectation.<br> Establishing in 2006, Gong cha had been deeply appreciated by its custoers <br> because of good words of mouth and unique customized service orginated<br> from Taiwan.</p>
+            <h2 class="font-bold text-[20px]">Unique Taste</h2>
+            <p class="text-[#777777]">A Unique and different style from other teapots gives a <br> luxurious and minimalist impression</p>
+            <h2 class="font-bold text-[20px]">Premium Quality</h2>
+            <p class="text-[#777777]">Premium Quality that makes tea more elegant and more <br> durable when you use it.</p>
+        </div>
+    </section>
+
+    <!--Hero 3 Section-->
+    <section class="container mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 mb-[90px] bg-gradient-to-r from-[#ff8938] to-[#ff0000] p-[70px] rounded-xl">
+        <div class="text-white space-y-4 relative">
+                        
+            <h2 class="text-[45px] font-bold">Meet Our Super<br> Clients</h2>
+            <p class="font-[500] text-[#f4f4f4]">There are many variations of passages of Lorem Ipsum<br> available, but the majority have suffered alteration in some<br> form, by injected humour, or randomised words which don't<br> look even slightly believable. </p>
+            <button class="py-3 px-5 rounded-md bg-white font-semibold">
+                <span class="bg-gradient-to-r from-[#ff8938] to-[#ff0000] bg-clip-text text-transparent">
+                    Show All
+                </span></button>
+            <div class="absolute left-[300px] top-[50px] lg:left-[90px] lg:top-[100px]">
+                <img src="./images/bg_cup.png" alt="">
+            </div>    
+        </div>
+        <!--md:left-[90px] md:top-[100px] -->
+        <div class="pl-[150px] relative">
+        <div class="bg-white rounded-lg p-6 w-[350px] sm:w-[433px] absolute -left-[40px] top-[100px] x-50">
+            <p class="text-[#777777]">We are providing the best and suitable home insurance services for the people who are interested to treatment</p>
+            <h2 class="font-bold text-xl">Ilham Yuda</h2>
+            <h3 class="text-[#777777]">Businessman</h3>
+            <div class="absolute -top-[30px] -left-[30px] bg-white p-1 rounded-full">
+                <img src="./images/client.png" alt="">
+            </div>
+            <img src="./images/circles.png" alt="" class="absolute right-4 bottom-4">
+        </div>
+        <div class="bg-white rounded-lg p-6 w-[350px] sm:w-[433px] relative mb-[50px] opacity-20">
+            <p class="text-[#777777]">We are providing the best and suitable home insurance services for the people who are interested to treatment</p>
+            <h2 class="font-bold text-xl">Ilham Yuda</h2>
+            <h3 class="text-[#777777]">Businessman</h3>
+            <div class="absolute -top-[30px] -left-[30px] bg-white p-1 rounded-full">
+                <img src="./images/client.png" alt="">
+            </div>
+        </div>
+        <div class="bg-white rounded-lg p-6 w-[350px] sm:w-[433px] relative opacity-20">
+            <p class="text-[#777777]">We are providing the best and suitable home insurance services for the people who are interested to treatment</p>
+            <h2 class="font-bold text-xl">Ilham Yuda</h2>
+            <h3 class="text-[#777777]">Businessman</h3>
+            <div class="absolute -top-[30px] -left-[30px] bg-white p-1 rounded-full">
+                <img src="./images/client.png" alt="">
+            </div>
+        </div>
+        </div>        
+    </section>
+
+    <!--Hero 4 Section-->
+    <section class="px-50 container mx-auto space-y-5 mb-20">
+        <div class="text-center">
+            <h2 class="text-[45px] font-extrabold">News & Events</h2>
+            <p class="text-[#777777]">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form,<br> by injected humour, or randomised words which don't look even slightly believable. </p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            <div class="px-4 py-3 border border-[#D2D2D2] rounded-md space-y-4">
+                <img src="./images/news-1.png" alt="">
+                <p class="text-[#777777]">Feb 05, 2027</p>
+                <h5 class="text-[20px] font-extrabold">Collecting 8 points for<br> discount</h5>
+                <p class="text-[#777777]">There are many variations of passages of<br> Lorem Ipsum available.</p>
+                <h6 class="font-bold">Learn More</h6>
+            </div>
+            <div class="px-4 py-3 border border-[#D2D2D2] rounded-md space-y-4">
+                <img src="./images/news-2.png" alt="">
+                <p class="text-[#777777]">Feb 05, 2027</p>
+                <h5 class="text-[20px] font-extrabold">Collecting 8 points for<br> discount</h5>
+                <p class="text-[#777777]">There are many variations of passages of<br> Lorem Ipsum available.</p>
+                <h6 class="font-bold">Learn More</h6>
+            </div>
+            <div class="px-4 py-3 border border-[#D2D2D2] rounded-md space-y-4">
+                <img src="./images/news-3.png" alt="">
+                <p class="text-[#777777]">Feb 05, 2027</p>
+                <h5 class="text-[20px] font-extrabold">Collecting 8 points for<br> discount</h5>
+                <p class="text-[#777777]">There are many variations of passages of<br> Lorem Ipsum available.</p>
+                <h6 class="font-bold">Learn More</h6>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer Section-->
+    <footer class="bg-[#ffefe9] p-12">
+        <div class="container mx-auto space-y-8">
+        <div class="flex justify-between">
+            <img src="./images/cup.png" alt="">
+            <div class="flex gap-2 items-center">
+                <p>Ready to get started?</p>
+                <button class="py-3 px-5 rounded-md text-white font-semibold bg-linear-to-r from-[#ff8938] to-[#ff0000]">Get Started</button>
+            </div>
+        </div>
+        <div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[25px] text-center md:text-left">
+                <ul class="space-y-2">
+                    <li class="font-semibold text-xl">Quick Links</li>
+                    <li class="text-[#777777]"><a href="">Home</a></li>
+                    <li class="text-[#777777]"><a href="">About Us</a></li>
+                    <li class="text-[#777777]"><a href="">Insurance</a></li>
+                    <li class="text-[#777777]"><a href="">Privacy Policy</a></li>
+                </ul>
+                <ul class="space-y-2">
+                    <li class="font-semibold text-xl">Our Service</li>
+                    <li class="text-[#777777]"><a href="">Life Insurance</a></li>
+                    <li class="text-[#777777]"><a href="">Car Insurance</a></li>
+                    <li class="text-[#777777]"><a href="">Health Insurance</a></li>
+                    <li class="text-[#777777]"><a href="">House Insurance</a></li>
+                </ul>
+                <ul class="space-y-2">
+                    <li class="font-semibold text-xl">Help</li>
+                    <li class="text-[#777777]"><a href="">FAQs</a></li>
+                    <li class="text-[#777777]"><a href="">Contact Us</a></li>                    
+                </ul> 
+                <div class="space-y-4">
+                    <h2 class="font-semibold text-3xl">Subscribe to our newsletter</h2>
+                    <input type="text" placeholder="Email address" class="border-b-2 pb-2 outline-none">
+                    <button class="h-8 w-8 rounded-full text-white font-semibold bg-linear-to-r from-[#ff8938] to-[#ff0000]"><i class="fa-solid fa-right-long"></i></button>
+
+                    <div class="flex gap-5">
+                        <span><i class="fa-brands fa-facebook-f"></i></span>
+                        <span><i class="fa-brands fa-twitter"></i></span>
+                        <span><i class="fa-brands fa-instagram"></i></span>
+                    </div>
+                </div>               
+            </div>
+        </div>
+        <p class="text-[#777777] text-center">&COPY; 2027 UIDesign.to - All rights reserved.</p>
+    </div>
+    </footer>
+    
+</body>
+</html>
